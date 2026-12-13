@@ -1,0 +1,295 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #eef4f2;
+    font-family: Arial, sans-serif;
+    color: #203b43;
+}
+
+.architecture {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.navbar {
+    background: #203b43;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar div {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+    color: #8ed0bd;
+    text-decoration: underline;
+}
+
+.hero {
+    background: #203b43;
+    color: white;
+    padding: 65px 25px;
+    text-align: center;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: #8ed0bd;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.architecture section {
+    background: white;
+    padding: 28px;
+    margin-top: 22px;
+    border-radius: 12px;
+}
+
+.architecture section h2 {
+    margin-top: 0;
+}
+
+.info-card {
+    background: #e2f4ee;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.info-card h3 {
+    color: #24775e;
+}
+
+.search-label {
+    display: block;
+    font-weight: bold;
+    margin: 20px 0 8px;
+}
+
+.component-search {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #9aaca6;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #203b43;
+}
+
+.component-search:focus {
+    outline: 3px solid #8ed0bd;
+    outline-offset: 2px;
+}
+
+.search-count {
+    font-size: 14px;
+    color: #60736e;
+    margin: 12px 0;
+}
+
+.components {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.component-card {
+    background: #f0f7f5;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #8ed0bd;
+}
+
+.component-card h3 {
+    margin-top: 8px;
+}
+
+.component-card p {
+    line-height: 1.5;
+}
+
+.component-category {
+    font-size: 12px;
+    color: #24775e;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.empty-state {
+    background: #f0f7f5;
+    border: 1px dashed #8aaca0;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.empty-state button {
+    background: #203b43;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.empty-state button:hover {
+    background: #24775e;
+}
+
+.empty-state button:focus-visible {
+    outline: 3px solid #8ed0bd;
+    outline-offset: 3px;
+}
+
+.flow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    max-width: 450px;
+    margin: 25px auto;
+}
+
+.flow div {
+    background: #8ed0bd;
+    padding: 17px;
+    border-radius: 9px;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+}
+
+.flow span {
+    font-weight: bold;
+}
+
+.flow small {
+    display: block;
+    font-weight: normal;
+    margin-top: 6px;
+}
+
+.source-list {
+    line-height: 2.2;
+}
+
+.source-list a {
+    color: #24775e;
+    font-weight: bold;
+}
+
+.source-list a:focus-visible {
+    outline: 3px solid #8ed0bd;
+    outline-offset: 3px;
+}
+
+.qa-progress {
+    background: #e2f4ee;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.progress-bar {
+    background: #d0ded9;
+    height: 12px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background: #24775e;
+    height: 100%;
+    transition: width 0.3s;
+}
+
+.qa-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 16px 0;
+    cursor: pointer;
+}
+
+.qa-item input {
+    width: 17px;
+    height: 17px;
+    accent-color: #24775e;
+}
+
+.qa-item input:focus-visible {
+    outline: 3px solid #8ed0bd;
+    outline-offset: 3px;
+}
+
+.architecture footer {
+    text-align: center;
+    padding: 25px;
+    color: #60736e;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .components {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar div {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .architecture {
+        padding: 10px;
+    }
+
+    .architecture section {
+        padding: 20px;
+    }
+}
