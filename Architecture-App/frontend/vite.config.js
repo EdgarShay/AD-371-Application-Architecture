@@ -3,5 +3,5 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/Ghost-Architecture-Dashboard-Application/",
+  base: "/Application-Architecture/",
 });

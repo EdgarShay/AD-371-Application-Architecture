@@ -31,24 +31,24 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: frontend/package-lock.json
+          cache-dependency-path: Architecture-App/frontend/package-lock.json
 
       - name: Install dependencies
-        working-directory: frontend
+        working-directory: Architecture-App/frontend
         run: npm ci
 
-      - name: Build
-        working-directory: frontend
+      - name: Build application
+        working-directory: Architecture-App/frontend
         run: npm run build
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload artifact
+      - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: frontend/dist
+          path: Architecture-App/frontend/dist
 
-      - name: Deploy
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4

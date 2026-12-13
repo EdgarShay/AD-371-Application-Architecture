@@ -1,24 +1,82 @@
+# =========================
+# Python / Django
+# =========================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+instance/
+instance/*.pyc
+
+# Django environment files
+.env
+.env.*
+*.env
+
+# Django static/media
+staticfiles/
+media/
+
+# =========================
+# React / Vite
+# =========================
+node_modules/
+dist/
+build/
+
+# Environment variables
+frontend/.env
+backend/.env
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
 # Logs
-logs
+# =========================
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# =========================
+# OS Files
+# =========================
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+
+# =========================
+# Testing
+# =========================
+.coverage
+.pytest_cache/
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
+
+# GitHub Modernize
+.github/modernize/
+.runtime/
+
+# Secrets
+*.pem
+*.key
+*.p12
+*.env
+*.secret
+*.vault
+*.secret.json
+*.key.json
+*.cert
+*.crt
+*.csr
+*.jks
+*.pfx
+*.der
