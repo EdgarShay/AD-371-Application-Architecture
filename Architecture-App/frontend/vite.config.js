@@ -3,5 +3,5 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/AD371-Application-Architecture/",
+  base: "/AD-371-Application-Architecture/",
 });
